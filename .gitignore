@@ -1,0 +1,4 @@
+node_modules/
+.clerk-js/
+*.log
+.DS_Store
