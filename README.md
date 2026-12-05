@@ -1,4 +1,8 @@
-# postgres-prefixed-ids
+# Postgres Prefixed IDs for readable primary keys
+
+`@brotskyllc/postgres-prefixed-ids` generates readable, table-specific text IDs in PostgreSQL, such as `usr_4kQ9xT2mBa7c`. It includes SQL triggers, a prefix registry, and a deploy-time prefix sync utility.
+
+[npm package](https://www.npmjs.com/package/@brotskyllc/postgres-prefixed-ids) · [License](./LICENSE)
 
 <p>
   <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" alt="" height="24" align="absmiddle"> Proudly uses PRLane</a>
@@ -146,6 +150,12 @@ bun install
 bun test test
 bun run typecheck
 ```
+
+## Frequently asked questions
+
+### Can I use prefixed IDs with Prisma?
+
+Yes. Use a string ID with the database-generated default shown in the Prisma example and install the trigger for the relevant table. PostgreSQL generates the ID on insert.
 
 ## License
 
