@@ -1,5 +1,11 @@
 # postgres-prefixed-ids
 
+<p>
+  <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" alt="" height="24" align="absmiddle"> Proudly uses PRLane</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.brotskydesigns.com/"><img src="https://www.brotskydesigns.com/apple-touch-icon.png" alt="" height="24" align="absmiddle"> By Brotsky, LLC</a>
+</p>
+
 Readable, prefixed text primary keys for PostgreSQL:
 
 ```
@@ -23,6 +29,14 @@ sync step keeps that table in line with your config on every deploy.
 - Tests run against a real Postgres engine in-process (PGlite).
 
 MIT licensed.
+
+## Used by
+
+<p>
+  <a href="https://www.myguardforce.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.myguardforce.com/myguardforce-logo-dark.svg"><img src="https://www.myguardforce.com/myguardforce-logo.png" alt="" height="24" align="absmiddle"></picture> MyGuardForce</a>
+</p>
+
+MyGuardForce uses the original prefixed ID generator in PostgreSQL.
 
 ## Install
 
@@ -132,12 +146,6 @@ bun install
 bun test test
 bun run typecheck
 ```
-
-## Credits
-
-Built for [MyGuardForce](https://www.myguardforce.com) and maintained by
-[Brotsky, LLC](https://www.brotskydesigns.com). Pull requests are managed with
-[PRLane](https://www.prlane.com).
 
 ## License
 
