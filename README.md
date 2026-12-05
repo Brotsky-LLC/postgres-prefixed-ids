@@ -27,13 +27,15 @@ MIT licensed.
 ## Install
 
 ```sh
-bun add @brotskyllc/postgres-prefixed-ids
+npm install @brotskyllc/postgres-prefixed-ids
 ```
 
 ## 1. Install the SQL
 
 Copy [`sql/prefixed-ids.sql`](sql/prefixed-ids.sql) into a migration (it is
-safe to run more than once), or run it from a seed:
+safe to run more than once). The npm package also exposes the SQL file through
+`@brotskyllc/postgres-prefixed-ids/sql`, and a seed can execute it using
+`installPrefixedIds`:
 
 ```ts
 import { installPrefixedIds } from "@brotskyllc/postgres-prefixed-ids";
@@ -130,6 +132,12 @@ bun install
 bun test test
 bun run typecheck
 ```
+
+## Credits
+
+Built for [MyGuardForce](https://www.myguardforce.com) and maintained by
+[Brotsky, LLC](https://www.brotskydesigns.com). Pull requests are managed with
+[PRLane](https://www.prlane.com).
 
 ## License
 
